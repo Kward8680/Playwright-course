@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 60
     runs-on: ubuntu-latest
     environment:
-      name: e2e-testsName: github-pages
+      name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
@@ -36,4 +36,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
 
-        
+
