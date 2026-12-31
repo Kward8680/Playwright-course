@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@7
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
       - name: Install dependencies
@@ -16,5 +16,3 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run your tests
         run: npx playwright test tests/home.spec.ts
-
-      
